@@ -1,0 +1,10 @@
+# Cài requirements-cuda.txt trước để lấy đúng bản GPU trên Windows.
+-r requirements.txt
+# Giữ bộ thư viện đã dùng tạo dataset để tái lập crop và kiểm tra pixel.
+Pillow==12.2.0
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.9
+torch==2.11.0+cu130
+torchvision==0.26.0+cu130
+ultralytics==8.4.102

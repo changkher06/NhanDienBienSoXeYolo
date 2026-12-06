@@ -1,0 +1,8 @@
+﻿path,sha256,filename_text,observed_text,note
+one_row/7_2427_1_33H522_75_180_589_294.jpg,d57f0bba12c180df9705f6bfc00dd6955d18a0e5e62468d122930f3dadcce0b8,33H522,33H5242,Filename omits digit 4 visible on the plate.
+two_rows/1_1950_0_362176_516_221_569_288.jpg,f12dab50d7ffd85f447a535ee8d22dc1c89c00af4084f3b20798eebfb74c8862,362176,36N2176,Filename omits letter N visible on the plate.
+two_rows/4_3383_0_36M089_213_214_388_330.jpg,893f0fd75c0b2fa18c5e535eef09d62b7c3196306be46d2f5e6862bf414ae5ae,36M089,36M0819,Filename omits digit 1 visible on the plate.
+two_rows/6_23_0_29A814_146_276_195_326.jpg,2d4227e878dca2e4bf44ca1c8bb03fc4b5cf86b768d8e2bcb180b9ee4acbaa7f,29A814,29A81473,Filename omits final digits 73.
+two_rows/7_136_0_30M467_205_236_252_289.jpg,328bc9759b34621715b763d799f306a5690be29a92bd361758be24e26f0df5f8,30M467,30M4867,Filename omits digit 8 visible on the plate.
+one_row/1_1959_1_BC36C26957_61_230_607_319.jpg,4ddd3c68b408d786b408c7b50f1cf1fc3fb265bbff01686dfa0c130867df68f7,BC36C26957,36C26957,Prefix BC in filename is absent from the visible plate.
+two_rows/1_1958_0_BC36C23990_237_250_397_331.jpg,5e6d3ba3d0e7c61ae7b2f504a31d706ef79b611a318e34aab371522425ac6fad,BC36C23990,36C23990,Prefix BC in filename is absent from the visible plate.

@@ -1,0 +1,5 @@
+# Python >= 3.12; phiên bản thư viện thực tế được ghi trong dataset_report.md.
+Pillow>=10.0
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8

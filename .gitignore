@@ -1,0 +1,9 @@
+data/
+models/
+results/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+.vscode/
