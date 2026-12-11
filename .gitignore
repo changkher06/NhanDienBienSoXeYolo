@@ -7,3 +7,15 @@ __pycache__/
 venv/
 .cache/
 .vscode/
+runs/
+videos_input/
+.claude/
+.qodo/
+*.bak.py
+*.db
+*.log
+*.err
+*.pt
+*.onnx
+*.engine
+*.mp4
